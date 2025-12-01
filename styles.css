@@ -1,0 +1,20 @@
+h1 {
+    color:darkblue;
+    text-align: center;
+}
+caption {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+table {
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
